@@ -62,7 +62,6 @@ img.img-primeira{
     height: 80px;
 }
 
-
 /* Inicio do Main */
 
 main{
@@ -80,15 +79,43 @@ main{
 }
 
 #all{
-    background: url(../imagens/fundo-caixa.png);
     max-width: 1000px;
     min-width: 900px;
 }
 
-/*Estilização do menu lateral*/
+/*Estilização geral de 'entrevista', 'mundo', 'destaque' e 'noticias'*/
+
+/*Estilização dos titulos*/
+.titulo-news, .titulo-entrevista h2, .titulo-mundo, .titulo-destaque h2, .titulo-noticias h2{
+    background-color: var(--cor-principal--);
+    color: var(--branco--);
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+/*Estilização dos "Corpos"*/
+#entrevista, #mundo, #destaque, #noticias{
+    width: 400px;
+    margin: 10px;
+    background: url(../imagens/fundo-caixa.png);
+    padding: 7px;
+}
+
+.email, .main-entrevista, .mundo-hoje, .main-destaque{
+    background-color: var(--branco--);
+    padding: 10px;
+}
+
+/*Estilização do menu lateral de 'INDEX' , 'BRASIL' e 'NEWS'*/
+#coluna1, #coluna2, #coluna3{
+    display: flex;
+    flex-direction: column;
+}
 
 #menu-lateral{
-    margin: 0 10px;
+    margin:  10px;
+    padding: 7px;
+    background: url(../imagens/fundo-caixa.png);
 }
 
 .nav-bar-lateral{
@@ -115,99 +142,12 @@ li:hover{
     background-color: rgba(245, 222, 179, 0.295);
 }
 
-/*Estilização da Entrevista*/
-
-#entrevista{
-    width: 400px;
-    margin: 0px 10px;
-}
-
-.titulo-entrevista h2{
-    background-color: var(--cor-principal--);
-    color: var(--branco--);
-    padding: 5px 10px;
-    width: 300px;
-    margin-bottom: 10px;
-    margin-left: 10px;
-}
-
-.main-entrevista{
-    background-color: var(--branco--);
-    padding: 10px;
-}
-
-.main-entrevista h3{
-    background-color: var(--vermelho--);
-    width: 296px;
-    padding: 2px;
-    margin-bottom: 10px;
-    text-transform: uppercase;
-    font-size: 16px;
-}
-
-#entrevista img{
-    width: 300px;
-}
-
-/*Estilização dos Destaques*/
-
-#destaque{
-    width: 400px;
-    margin: 0 10px;
-}
-
-.titulo-destaque h2{
-    background-color: var(--cor-principal--);
-    color: var(--branco--);
-    padding: 5px 10px;
-    width: 300px;
-    margin-bottom: 10px;
-}
-
-.main-destaque{
-    background-color: var(--branco--);
-    padding: 10px;
-}
-
-.main-destaque h3{
-    background-color: var(--vermelho--);
-    color: var(--branco--);
-    width: 175px;
-    padding: 2px;
-    margin-bottom: 10px;
-    text-transform: uppercase;
-    font-size: 16px;
-}
-
-#destaque img{
-    width: 300px;
-    padding: 10px;
-}
-
-/*Estilização do Container*/
-
-#container-secundario{
-    display: flex;
-    padding: 10px;
-}
-
 /*Estilização de News*/
 
 #news{
-    margin: 0px 10px;
-}
-
-.titulo-news{
-    background-color: var(--cor-principal--);
-    color: var(--branco--);
-    padding: 5px;
-    width: 170px;
-    margin-bottom: 10px;
-}
-
-.email{
-    background-color: var(--branco--);
-    padding: 5px;
+    margin: 10px;
+    padding: 7px;
+    background: url(../imagens/fundo-caixa.png);
 }
 
 .email input{
@@ -222,24 +162,24 @@ li:hover{
     color: white;
 }
 
-/*Estilização Mundo e Noticias*/
 
-#mundo{
-    margin: -65px 10px 0px 10px;
-}
+/*Estilização da Entrevista*/
 
-.titulo-mundo{
-    background-color: var(--cor-principal--);
-    color: var(--branco--);
-    padding: 5px 10px;
-    width: 300px;
+.main-entrevista h3{
+    background-color: var(--vermelho--);
+    width: 296px;
+    padding: 2px;
     margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 16px;
 }
 
-.mundo-hoje{
-    background-color: var(--branco--);
-    padding: 5px;
+#entrevista img{
+    width: 300px;
 }
+
+
+/*Estilização Mundo e Noticias*/
 
 .main-mundo{
     display: flex;
@@ -265,31 +205,240 @@ li:hover{
     padding-bottom: 4px;
 }
 
-/*Estilização de Noticias*/
 
-#noticias{
-    margin: -65px 10px 0px 10px;
+/*Estilização dos 'Destaques' e 'Noticias'*/
 
-}
-
-.titulo-noticias{
-    background-color: var(--cor-principal--);
+.main-destaque h3{
+    background-color: var(--vermelho--);
     color: var(--branco--);
-    padding: 5px 10px;
-    width: 300px;
+    width: 175px;
+    padding: 2px;
     margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 16px;
 }
+
+#destaque img{
+    width: 300px;
+    padding: 10px;
+}
+
+
+/*Estilização de Noticias*/
 
 .noticias-hoje{
     background-color: var(--branco--);
     padding: 5px;
 }
 
-
 .divisor{
     border: 0.02rem solid rgba(0, 0, 0, 0.171);
     margin: 20px 0px;
-    width: 350px;
+    width: 300px;
+}
+
+
+/*Estilização do Brasil*/
+
+#all-brasil{
+    display: flex;
+}
+
+.divisor-brasil{
+    border: 0.1em solid rgba(0, 0, 0, 0.329);
+    margin: 20px 0px;
+}
+
+
+/*Estilização ultima entrevista BRASIL*/
+
+#entrevista-brasil{
+    background: url(../imagens/fundo-caixa.png);
+    margin: 10px;
+    padding: 7px;
+}
+
+.titulo-entrevista-brasil h2{
+    background-color: var(--cor-principal--);
+    color: var(--branco--);
+    padding: 5px 10px;
+    margin-bottom: 10px;
+}
+
+.main-entrevista-brasil{
+    background-color: var(--branco--);
+}
+
+.main-entrevista-brasil h3{
+    background-color: var(--vermelho--);
+    width: 296px;
+    padding: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+
+/*Estilização de News*/
+
+#container-principal-brasil{
+    display: flex;
+    flex-direction: column;
+}
+
+#news-brasil{
+    margin: 0px 10px;
+    background: url(../imagens/fundo-caixa.png);
+    padding: 7px;
+}
+
+.titulo-news-brasil{
+    background-color: var(--cor-principal--);
+    color: var(--branco--);
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.email-brasil{
+    background-color: var(--branco--);
+    padding: 5px;
+}
+
+.email-brasil form{
+    display: flex;
+    flex-direction: column;
+}
+
+.email-brasil input{
+    padding: 10px;
+}
+
+.email-brasil button{
+    padding: 10px;
+    width: 100px;
+    background-color: var(--vermelho--);
+    border: 1px solid red;
+    color: white;
+}
+
+
+/*Estilização do Mundo*/
+
+#mundo-brasil{
+    margin: 10px;
+    background: url(../imagens/fundo-caixa.png);
+    padding: 7px;
+}
+
+.titulo-mundo-brasil{
+    background-color: var(--cor-principal--);
+    color: var(--branco--);
+    padding: 5px 10px;
+    margin-bottom: 5px;
+}
+
+.mundo-hoje-brasil{
+    background-color: var(--branco--);
+    padding: 5px;
+}
+
+.main-mundo-brasil{
+    display: flex;
+}
+
+.main-mundo-brasil img{
+    width: 100px;
+}
+
+.main-mundo-brasil p{
+    padding-left: 5px;
+}
+
+.main-mundo-brasil:hover{
+    cursor: pointer;
+}
+
+
+/*Estilização de Fotos*/
+
+#all-fotos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/*Estilização de Destaque*/
+
+#destaque-fotos{
+    margin: 10px;
+    background: url(../imagens/fundo-caixa.png);
+    padding: 7px;
+}
+
+.titulo-destaque-fotos h2{
+    background-color: var(--cor-principal--);
+    color: var(--branco--);
+    padding: 5px 10px;
+    margin-bottom: 10px;
+}
+
+.main-destaque-fotos{
+    background-color: var(--branco--);
+    padding: 10px;
+}
+
+.main-destaque-fotos h3{
+    background-color: var(--vermelho--);
+    color: var(--branco--);
+    width: 175px;
+    padding: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+#destaque-fotos img{
+    width: 1000px;
+}
+
+
+/*Estilização de Fotos*/
+
+#mundo-fotos{
+    margin: 10px;
+    background: url(../imagens/fundo-caixa.png);
+    padding: 7px;
+    width: 1017px;
+}
+
+.titulo-mundo-fotos{
+    background-color: var(--cor-principal--);
+    color: var(--branco--);
+    padding: 5px 10px;
+    margin-bottom: 5px;
+}
+
+.mundo-hoje-fotos{
+    background-color: var(--branco--);
+    padding: 5px;
+}
+
+.main-mundo-fotos{
+    display: flex;
+}
+
+.main-mundo-fotos img{
+    width: 100px;
+}
+
+.main-mundo-fotos p{
+    padding-left: 5px;
+}
+
+.main-mundo-fotos:hover{
+    cursor: pointer;
 }
 
 

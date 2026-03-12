@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style/style.css">
     <link rel="shortcut icon" href="imagens/logo.png" type="image/x-icon">
 </head>
-<body>
+<body id="home">
     <header>
 
         <div id="logo">
@@ -15,26 +15,26 @@
             <img class="img-segunda" src="imagens/detalhe-topo.png" alt="">
         </div>
         <div class="nav-bar">
-            <ul>
-                <a href="#">
+            <ul id="nav-bar">
+                <a class="home" href="index.html">
                     <li>Home</li>
                 </a>
-                <a href="#">
+                <a class="brasil" href="pages/brasil.html">
                     <li>Brasil</li>
                 </a>
-                <a href="#">
+                <a class="internacional" href="#">
                     <li>Internacional</li>
                 </a>
-                <a href="#">
+                <a class="economia" href="#">
                     <li>Economia</li>
                 </a>
-                <a href="#">
+                <a class="saude" href="#">
                     <li>Saúde</li>
                 </a>
-                <a href="#">
+                <a class="ciencia" href="#">
                     <li>Ciência</li>
                 </a>
-                <a href="#">
+                <a class="fotos" href="../pages/fotos.html">
                     <li>Fotos</li>
                 </a>
             </ul>
@@ -49,162 +49,164 @@
         <div id="all">
             <div id="container-principal">
 
-                <div id="menu-lateral">
-                    <div class="titulo-lateral">
-                        <h2>Entrevistas</h2>
+                <div id="coluna1">
+                    <div id="menu-lateral">
+                        <div class="titulo-lateral">
+                            <h2>Entrevistas</h2>
+                        </div>
+                        <div class="nav-bar-lateral">
+                            <ul>
+                                <li>José Almeida</li>
+                                <li>Felipe Silva</li>
+                                <li>Renato Rodrigues</li>
+                                <li>Aberlado Silveira</li>
+                                <li>André Carlos</li>
+                                <li>João Pedro Melo</li>
+                                <li>Fernando Weiss</li>
+                                <li>Victor Gonçalves</li>
+                                <li>Jorje Sampaoli</li>
+                            </ul>
+                        </div>
                     </div>
-                    <div class="nav-bar-lateral">
-                        <ul>
-                            <li>José Almeida</li>
-                            <li>Felipe Silva</li>
-                            <li>Renato Rodrigues</li>
-                            <li>Aberlado Silveira</li>
-                            <li>André Carlos</li>
-                            <li>João Pedro Melo</li>
-                            <li>Fernando Weiss</li>
-                            <li>Victor Gonçalves</li>
-                            <li>Jorje Sampaoli</li>
-                        </ul>
+
+                    <div id="news">
+                        <div class="titulo-news">
+                            <h2>News</h2>
+                        </div>
+                        <div class="email">
+                            <form action="">
+                                <label for="text">Email:</label>
+                                <input type="email" name="email" id="email" placeholder="E-mail">
+                                <button type="submit">Cadastrar</button>
+                            </form>
+                        </div>
                     </div>
                 </div>
 
-
-                <div id="entrevista">
-                    <div class="titulo-entrevista">
-                        <h2>Última entrevista</h2>
-                    </div>
-                    <div class="main-entrevista">
-                        <h3>Entrevista com Felipe Silva</h3>
-                        <img src="imagens/doutor.jpg" alt="">
-                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Corrupti provident </p>
-                        <a href="#">Leia Mais...</a>
-                    </div>
-                </div>
-
-
-                <div id="destaque">
-                    <div class="titulo-destaque">
-                        <h2>Destaque</h2>
-                    </div>
-                    <div class="main-destaque">
-                        <h3>Nova Legislação</h3>
-                        <img src="imagens/taxi.jpg" alt="">
-                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim tempor?</p>
-                        <a href="#">Leia Mais...</a>
-                    </div>
-                </div>
-            </div>
-
-            <div id="container-secundario">
-
-                <div id="news">
-                    <div class="titulo-news">
-                        <h2>News</h2>
-                    </div>
-                    <div class="email">
-                        <label for="text">Email:</label>
-                        <input type="email" name="email" id="email" placeholder="E-mail">
-                        <button type="submit">Cadastrar</button>
-                    </div>
-                </div>
-
-                <div id="mundo">
-                    <div class="titulo-mundo">
-                        <h2>Mundo</h2>
-                    </div>
-
-                    <div class="mundo-hoje">
-
-                        <div class="main-mundo">
-                            <img src="imagens/mundo.jpg" alt="">
-                            <div class="conteudo-mundo">
-                            <p class="titulo-conteudo">Crise Européia</p>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                            </div>
+                <div id="coluna2">
+                    <div id="entrevista">
+                        <div class="titulo-entrevista">
+                            <h2>Última entrevista</h2>
                         </div>
-
-                        <div class="divisor"></div>                    
-
-                        <div class="main-mundo">
-                            <img src="imagens/mundo.jpg" alt="">
-                            <div class="conteudo-mundo">
-                            <p class="titulo-conteudo">Usa tentam novo acordo</p>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                            </div>
-                        </div>
-
-                        <div class="divisor"></div>
-
-
-                        <div class="main-mundo">
-                            <img src="imagens/mundo.jpg" alt="">
-                            <div class="conteudo-mundo">
-                            <p class="titulo-conteudo">guerra na síria</p>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                            </div>
-                        </div>
-
-                        <div class="divisor"></div>
-
-                        <div class="main-mundo">
-                            <img src="imagens/mundo.jpg" alt="">
-                            <div class="conteudo-mundo">
-                            <p class="titulo-conteudo">Russia aprova lei</p>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                            </div>
-                        </div>
-                    </div>
-
-
-                </div>
-
-
-                <div id="noticias">
-                    <div class="titulo-noticias">
-                        <h2>Notícias Recentes</h2>
-                    </div>
-
-                    <div class="noticias-hoje">
-                        <div class="main-mundo">
-                            <img src="imagens/tecnologia.jpg" alt="">
-                            <div class="conteudo-mundo">
-                            <p class="titulo-conteudo">Novas Tecnologias!</p>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                            </div>
-                        </div>
-
-                        <div class="divisor"></div>
-
-                        <div class="main-mundo">
-                            <img src="imagens/cidade.jpg" alt="">
-                            <div class="conteudo-mundo">
-                            <p class="titulo-conteudo">Parlamento aprova...</p>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                            </div>
-                        </div>
-
-                        <div class="divisor"></div>
-
-                        <div class="main-mundo">
-                            <img src="imagens/taxi.jpg" alt="">
-                            <div class="conteudo-mundo">
-                            <p class="titulo-conteudo">Taxistas na cidade!</p>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                            </div>
-                        </div>
-
-                        <div class="divisor"></div>
-
-                        <div class="main-mundo">
+                        <div class="main-entrevista">
+                            <h3>Entrevista com Felipe Silva</h3>
                             <img src="imagens/doutor.jpg" alt="">
-                            <div class="conteudo-mundo">
-                            <p class="titulo-conteudo">Comissão aprova...</p>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Corrupti provident </p>
+                            <a href="#">Leia Mais...</a>
+                        </div>
+                    </div>
+
+                    <div id="mundo">
+                        <div class="titulo-mundo">
+                            <h2>Mundo</h2>
+                        </div>
+                        <div class="mundo-hoje">
+                            <div class="main-mundo">
+                                <img src="imagens/mundo.jpg" alt="">
+                                <div class="conteudo-mundo">
+                                <p class="titulo-conteudo">Crise Européia</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
+                            </div>
+
+                            <div class="divisor"></div>                    
+
+                            <div class="main-mundo">
+                                <img src="imagens/mundo.jpg" alt="">
+                                <div class="conteudo-mundo">
+                                <p class="titulo-conteudo">Usa tentam novo acordo</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
+                            </div>
+
+                            <div class="divisor"></div>
+
+
+                            <div class="main-mundo">
+                                <img src="imagens/mundo.jpg" alt="">
+                                <div class="conteudo-mundo">
+                                <p class="titulo-conteudo">guerra na síria</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
+                            </div>
+
+                            <div class="divisor"></div>
+
+                            <div class="main-mundo">
+                                <img src="imagens/mundo.jpg" alt="">
+                                <div class="conteudo-mundo">
+                                <p class="titulo-conteudo">Russia aprova lei</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="coluna3">
+                    <div id="destaque">
+                        <div class="titulo-destaque">
+                            <h2>Destaque</h2>
+                        </div>
+                        <div class="main-destaque">
+                            <h3>Nova Legislação</h3>
+                            <img src="imagens/taxi.jpg" alt="">
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim tempor?</p>
+                            <a href="#">Leia Mais...</a>
+                        </div>
+                    </div>
+
+                    <div id="noticias">
+                        <div class="titulo-noticias">
+                            <h2>Notícias Recentes</h2>
+                        </div>
+
+                        <div class="noticias-hoje">
+                            <div class="main-mundo">
+                                <img src="imagens/tecnologia.jpg" alt="">
+                                <div class="conteudo-mundo">
+                                <p class="titulo-conteudo">Novas Tecnologias!</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
+                            </div>
+
+                            <div class="divisor"></div>
+
+                            <div class="main-mundo">
+                                <img src="imagens/cidade.jpg" alt="">
+                                <div class="conteudo-mundo">
+                                <p class="titulo-conteudo">Parlamento aprova...</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
+                            </div>
+
+                            <div class="divisor"></div>
+
+                            <div class="main-mundo">
+                                <img src="imagens/taxi.jpg" alt="">
+                                <div class="conteudo-mundo">
+                                <p class="titulo-conteudo">Taxistas na cidade!</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
+                            </div>
+
+                            <div class="divisor"></div>
+
+                            <div class="main-mundo">
+                                <img src="imagens/doutor.jpg" alt="">
+                                <div class="conteudo-mundo">
+                                <p class="titulo-conteudo">Comissão aprova...</p>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
+
             </div>
+
         </div>
     </main>
 
